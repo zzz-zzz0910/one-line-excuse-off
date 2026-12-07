@@ -1,0 +1,1 @@
+Rollback initiated: the new code asked the production database a question it was not emotionally prepared to answer.
